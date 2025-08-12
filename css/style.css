@@ -1,0 +1,22 @@
+#left,
+#right {
+  width: 400px;
+  min-height: 400px;
+  float: left;
+  border: 2px solid #000;
+  text-align: center;
+}
+
+#right {
+  margin-left: 50px;
+}
+
+#left {
+  height: 100%;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+}
